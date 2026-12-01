@@ -94,7 +94,7 @@ in every color.
 The navi Yeshayahu says,  
 "All your children will learn from Hashem."
 
-So Meir builds a cheder out of wooden blocks,  
+So Meir builds a school out of wooden blocks,  
 where no one is too small  
 to ask a question.
 
