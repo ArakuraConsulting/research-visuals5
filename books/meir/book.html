@@ -34,6 +34,7 @@ button.primary{background:var(--block);border-color:var(--block);color:#fff}
 .slot{aspect-ratio:4/3;max-width:100%;background:var(--slot);border:2px dashed var(--line);border-radius:12px;display:grid;place-content:center;gap:8px;padding:18px;text-align:center;color:var(--soft);font-size:14px}
 .slot b{font-family:var(--display);font-weight:500;color:var(--ink);font-size:15px}
 .slot.sheet{aspect-ratio:16/9}
+.art{display:block;width:100%;max-width:100%;height:auto;border-radius:12px;align-self:start}
 .side{display:grid;gap:14px;align-content:start;min-width:0}
 .pg{font:600 12px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--block)}
 .text{font-family:var(--display);font-size:1.18rem;line-height:1.55;white-space:pre-line;margin:0}
@@ -75,12 +76,14 @@ document.getElementById('t').textContent=D.title;
 document.getElementById('e').textContent=D.epigraph;
 const book=document.getElementById('book');
 const MISSING=['07'];
+const IMAGES=['01'];
 function copyBtn(text){const b=document.createElement('button');b.textContent='Copy prompt';b.onclick=()=>{const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy prompt',1500)};if(navigator.clipboard){navigator.clipboard.writeText(text).then(done).catch(()=>sel(b))}else sel(b)};return b}
 function sel(b){const pre=b.parentElement.querySelector('pre');const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected: press copy'}
 function spread({id,label,text,scene,prompt,audio,sheet}){
   const el=document.createElement('article');el.className='spread';el.id='p'+id;
   el.innerHTML=`<div class="slot${sheet?' sheet':''}"><b>${sheet?'Meir character sheet':'Illustration goes here'}</b><span></span></div><div class="side"><div class="pg"></div><p class="text"></p></div>`;
   el.querySelector('.slot span').textContent=scene;el.querySelector('.pg').textContent=label;
+  if(IMAGES.includes(id)){const im=document.createElement('img');im.className='art';im.src='images/page'+id+'.jpg';im.alt=scene;el.querySelector('.slot').replaceWith(im)}
   const tx=el.querySelector('.text');if(text)tx.textContent=text;else tx.remove();
   const side=el.querySelector('.side');
   if(audio&&!MISSING.includes(id)){const a=document.createElement('audio');a.controls=true;a.preload='none';a.src=audio;a.id='a'+id;side.appendChild(a)}
