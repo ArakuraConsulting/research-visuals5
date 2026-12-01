@@ -136,6 +136,9 @@ It is a train,
 with a seat for everybody,  
 going all the way to Yerushalayim.
 
+His little brother Rafi  
+gets the seat right behind the driver.
+
 ### Page 12
 
 After Shabbos, Daddy helps Meir  
