@@ -21,10 +21,11 @@ anything can be anything.
 
 ### Page 02
 
-To everyone else, it is a tower of bricks.  
-Red, yellow, red, blue.
+To everyone else, it is a tower of magnet tiles,  
+taller than Meir himself.  
+Red, yellow, green, blue.
 
-But Meir closes one eye,  
+But Meir looks all the way up,  
 and the tower becomes a castle,  
 with a flag on top  
 and a king inside who is very, very kind.
@@ -34,9 +35,12 @@ and a king inside who is very, very kind.
 A pile of cushions is a ship,  
 and a grabber stick is the wheel.
 
-The drawer handle is a cable car,  
-and the toothbrush is riding it  
-all the way up the mountain.
+A big cardboard box is a boat for two,  
+so his little brother Rafi can come too.
+
+The fan with straws poking out of it  
+is a porcupine.  
+A very friendly one.
 
 And Mommy's colander?  
 That is a space helmet,  
@@ -136,10 +140,22 @@ It is a train,
 with a seat for everybody,  
 going all the way to Yerushalayim.
 
-His little brother Rafi  
-gets the seat right behind the driver.
+Rafi gets the seat right behind the driver.
 
 ### Page 12
+
+The navi Yeshayahu says that on that day,  
+a great shofar will be blown,  
+and everyone who is far away  
+will come home.
+
+So Meir builds a listening dish  
+on the roof of the car,  
+and points it at the stars.
+
+Just in case it's tonight.
+
+### Page 13
 
 After Shabbos, Daddy helps Meir  
 unscrew the Shabbos lamps.
@@ -155,7 +171,7 @@ Meir leaves an empty space.
 "That is for the Beis HaMikdash," he whispers.  
 "Hashem will build that one."
 
-### Page 13
+### Page 14
 
 "Meir, it's bedtime," Mommy calls.
 
@@ -174,7 +190,7 @@ Meir thinks.
 "in here."  
 And he taps his head.
 
-### Page 14
+### Page 15
 
 The next morning, Meir sits down to play.  
 He picks up a block.  
@@ -190,7 +206,7 @@ what will he build then?
 If everything is already there,  
 what will he imagine?
 
-### Page 15
+### Page 16
 
 Meir finds Daddy.  
 "When Mashiach comes,  
@@ -210,7 +226,7 @@ Daddy smiles.
 Maybe something nobody  
 has ever imagined."
 
-### Page 16
+### Page 17
 
 Meir holds the little red block  
 up to the window.  
@@ -235,7 +251,8 @@ Each thing Meir builds comes from a real source. Please have these checked by yo
 - **The wolf and the lamb (page 09):** Yeshayahu 11:6. The Rambam (Hilchos Melachim 12:1) reads this as a metaphor for peace among nations; the story keeps it literal, the way a child would.
 - **Trees giving fruit every day (page 10):** Shabbos 30b, Rabban Gamliel. In the same passage he says the land itself will bring forth cakes. Meir's cake *tree* is his own invention.
 - **No fighting or jealousy, enough for everyone (page 11):** Rambam, Hilchos Melachim 12:5.
-- **Lights shining out to the whole world (page 12):** echoes Yeshayahu 60:3, "Nations will walk by your light." The story does not quote it directly.
-- **"Hashem will build that one" (page 12):** Rashi on Sukkah 41a teaches that the third Beis HaMikdash will come down already built from Heaven. The Rambam (Hilchos Melachim 11:1) describes Mashiach building it. The story follows Rashi's view.
-- **Children playing in Yerushalayim (page 15):** Zechariah 8:5.
+- **Lights shining out to the whole world (page 13):** echoes Yeshayahu 60:3, "Nations will walk by your light." The story does not quote it directly.
+- **"Hashem will build that one" (page 13):** Rashi on Sukkah 41a teaches that the third Beis HaMikdash will come down already built from Heaven. The Rambam (Hilchos Melachim 11:1) describes Mashiach building it. The story follows Rashi's view.
+- **The great shofar and everyone coming home (page 12):** Yeshayahu 27:13.
+- **Children playing in Yerushalayim (page 16):** Zechariah 8:5.
 - **Epigraph:** Tehillim 126:1, sung before bentching on Shabbos and Yom Tov.

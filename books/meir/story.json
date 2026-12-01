@@ -9,13 +9,13 @@
   },
   {
    "id": "02",
-   "text": "To everyone else, it is a tower of bricks.\nRed, yellow, red, blue.\n\nBut Meir closes one eye,\nand the tower becomes a castle,\nwith a flag on top\nand a king inside who is very, very kind.",
-   "scene": "Split imagination scene: Meir kneels beside a small, wobbly tower of colorful building bricks; behind and above it, rendered in soft glowing dreamlike watercolor with a sparkly outline, the same tower grows into a huge fairy-tale castle with a flag, and a gentle smiling king waving from a window. Meir has one eye closed, imagining."
+   "text": "To everyone else, it is a tower of magnet tiles,\ntaller than Meir himself.\nRed, yellow, green, blue.\n\nBut Meir looks all the way up,\nand the tower becomes a castle,\nwith a flag on top\nand a king inside who is very, very kind.",
+   "scene": "Meir standing beside a very tall, skinny tower of colorful translucent magnetic tiles that is taller than he is, looking all the way up at the top with his mouth open in wonder, one more tile in his hand. Behind and above it, in soft glowing dreamlike watercolor with a sparkly outline, the tower grows into a huge fairy-tale castle with a flag, and a gentle smiling king waving from a window."
   },
   {
    "id": "03",
-   "text": "A pile of cushions is a ship,\nand a grabber stick is the wheel.\n\nThe drawer handle is a cable car,\nand the toothbrush is riding it\nall the way up the mountain.\n\nAnd Mommy's colander?\nThat is a space helmet,\nof course.",
-   "scene": "Meir sitting high on a tall stack of green and beige couch cushions piled on an armchair, steering with a long grabber stick as if it were a ship's wheel, wearing a pink kitchen colander on his head like a helmet, very serious and proud. Behind him, in soft dreamlike glow, a sailing ship riding gentle waves. In a small corner vignette: a toothbrush and a twisty red-and-white snake puzzle toy hanging on a silver kitchen drawer handle, imagined in dreamy glow as a little cable car gliding up a snowy mountain."
+   "text": "A pile of cushions is a ship,\nand a grabber stick is the wheel.\n\nA big cardboard box is a boat for two,\nso his little brother Rafi can come too.\n\nThe fan with straws poking out of it\nis a porcupine.\nA very friendly one.\n\nAnd Mommy's colander?\nThat is a space helmet,\nof course.",
+   "scene": "Meir and his little brother Rafi sitting together in a big cardboard box on a living-room carpet, Meir in front steering with a long grabber stick and wearing a pink kitchen colander on his head like a helmet, Rafi behind him giggling. Around the box, in soft dreamlike glow, gentle ocean waves and a little sail. In the background, a tall white tower fan with bright pink, green, and yellow straws poking out of its vents, imagined in dreamy glow as a friendly smiling porcupine. A stack of couch cushions nearby."
   },
   {
    "id": "04",
@@ -54,31 +54,36 @@
   },
   {
    "id": "11",
-   "text": "The Rambam says that when Mashiach comes,\nthere will be no fighting and no jealousy,\nbecause there will be enough for everyone.\n\nSo Meir lays every chair in the house\non the floor in a long, long row.\nIt is a train,\nwith a seat for everybody,\ngoing all the way to Yerushalayim.\n\nHis little brother Rafi\ngets the seat right behind the driver.",
+   "text": "The Rambam says that when Mashiach comes,\nthere will be no fighting and no jealousy,\nbecause there will be enough for everyone.\n\nSo Meir lays every chair in the house\non the floor in a long, long row.\nIt is a train,\nwith a seat for everybody,\ngoing all the way to Yerushalayim.\n\nRafi gets the seat right behind the driver.",
    "scene": "Meir sitting in the front chair of a long 'train' made of dining chairs laid on their backs in a row across a wooden herringbone living-room floor, steering proudly, with his little brother Rafi beaming in the chair right behind him, and teddy bears and dolls riding in the other chairs. In dreamlike glow, the chairs become a long, cheerful train winding through hills toward golden Jerusalem, full of people of all ages helping each other aboard and sharing seats and food."
   },
   {
    "id": "12",
+   "text": "The navi Yeshayahu says that on that day,\na great shofar will be blown,\nand everyone who is far away\nwill come home.\n\nSo Meir builds a listening dish\non the roof of the car,\nand points it at the stars.\n\nJust in case it's tonight.",
+   "scene": "Night on a quiet suburban driveway. A toy shopping cart turned upside down on the roof of the family car, its little red wheels pointing at the starry sky like a satellite dish. Meir in his kippah stands on the driveway beside Daddy (short brown beard, black kippah), wearing a pair of big headphones, listening very seriously, one hand cupped to his ear. Above, in soft dreamlike glow among the stars, a great golden shofar and gentle streams of light carrying families from far away toward a glowing Jerusalem on the horizon."
+  },
+  {
+   "id": "13",
    "text": "After Shabbos, Daddy helps Meir\nunscrew the Shabbos lamps.\n\nMeir stacks them up high,\nwith the lights on top,\nshining out to the whole world.\n\nAnd at the very top,\nin the tallest, most careful place of all,\nMeir leaves an empty space.\n\n\"That is for the Beis HaMikdash,\" he whispers.\n\"Hashem will build that one.\"",
    "scene": "Evening. On a round upholstered ottoman, a tall tower Meir has built from white boards and the round white glass globes of lamps, the globes glowing warmly so soft rays of light stream out through the window into the night, over rooftops and far away. Meir kneels beside it gazing up at an empty space at the very top, where a gentle golden heavenly light descends from the clouds with only a faint suggestion of the Beis HaMikdash forming from light. A warm father (Daddy) with a short brown beard stands nearby smiling. Meir's face full of wonder."
   },
   {
-   "id": "13",
+   "id": "14",
    "text": "\"Meir, it's bedtime,\" Mommy calls.\n\nShe stops in the doorway.\nThe city fills the whole floor.\n\n\"What is it?\" she asks.\n\n\"It's Mashiach,\" says Meir.\n\"It's what it looks like.\"\n\n\"How do you know?\"\n\nMeir thinks.\n\"Because I've been there,\" he says,\n\"in here.\"\nAnd he taps his head.",
    "scene": "A loving mother (Mommy) in a modest long skirt, long sleeves, and a soft headscarf (tichel), standing in a doorway with warm light behind her, smiling at Meir. Meir, in his pajamas and kippah, stands beside his huge colorful brick city on the floor, tapping his head with one finger and grinning."
   },
   {
-   "id": "14",
+   "id": "15",
    "text": "The next morning, Meir sits down to play.\nHe picks up a block.\nAnd then he stops.\n\nIf Mashiach comes,\nand everyone is healthy,\nand every shul is full,\nand the wolf is friends with the lamb...\n\nwhat will he build then?\n\nIf everything is already there,\nwhat will he imagine?",
    "scene": "Morning light. Meir sitting alone on the floor with one red brick in his hand, not building, looking thoughtfully into the distance with a puzzled, wondering expression. His city from yesterday is around him. Gentle, contemplative mood, soft pastel morning colors, a single small question-mark shaped curl of light drifting in the sunbeam (no text)."
   },
   {
-   "id": "15",
+   "id": "16",
    "text": "Meir finds Daddy.\n\"When Mashiach comes,\nwill there still be playing?\"\n\nDaddy takes out his Tanach\nand turns the pages.\n\"The navi Zechariah says\nthe streets of Yerushalayim\nwill be full of boys and girls,\nplaying.\"\n\n\"Playing what?\"\n\nDaddy smiles.\n\"That, I don't know.\nMaybe something nobody\nhas ever imagined.\"",
    "scene": "A warm father (Daddy) with a short brown beard, black kippah, white shirt, and tzitzis, sitting at a dining table with an open sefer, Meir leaning on his arm looking up at him. Through the window behind them, in a soft dreamlike glow, the golden stone streets of Jerusalem full of happy children playing, running, skipping."
   },
   {
-   "id": "16",
+   "id": "17",
    "text": "Meir holds the little red block\nup to the window.\nIt is small.\nIt could be anything.\n\nWhat will Meir imagine\nwhen Mashiach comes?\n\nAnd what will you?",
    "scene": "Final page: Meir standing at a big sunny window, holding one red brick up to the light with both hands, light streaming around him, soft swirls of color and faint sparkles beyond the window suggesting endless possibility, open sky. Hopeful, peaceful, wondering. Behind him on the floor, his little brother Rafi happily builds his own small, wobbly tower of blocks."
   }

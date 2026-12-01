@@ -14,8 +14,8 @@ MEIR = ("Meir: a sturdy 4-year-old religious Jewish boy, exactly as in the appro
  "and grey-beige loafers.")
 
 RAFI = ("Rafi: Meir's little brother, a chubby, cheerful boy of about two and a half, clearly a little boy, not a girl. Round "
- "cherub face, very rosy cheeks, big brown eyes. Long, soft, wavy dark-brown hair falling to his shoulders, uncut as is the "
- "custom for Jewish boys before age three. No kippah. A soft light-green short-sleeved top and matching shorts, bare feet "
+ "cherub face, very rosy cheeks, big brown eyes. Long, soft, wavy dark-brown hair, uncut as is the custom for Jewish boys "
+ "before age three, usually tied up in a little topknot on top of his head. No kippah. A soft light-green short-sleeved top and matching shorts, bare feet "
  "or little socks. Smaller and rounder than Meir, drawn in exactly the same style.")
 
 def call(prompt, refs=(), aspect="4:3"):

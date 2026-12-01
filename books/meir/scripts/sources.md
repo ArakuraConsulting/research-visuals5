@@ -11,7 +11,8 @@ Each thing Meir builds comes from a real source. Please have these checked by yo
 - **The wolf and the lamb (page 09):** Yeshayahu 11:6. The Rambam (Hilchos Melachim 12:1) reads this as a metaphor for peace among nations; the story keeps it literal, the way a child would.
 - **Trees giving fruit every day (page 10):** Shabbos 30b, Rabban Gamliel. In the same passage he says the land itself will bring forth cakes. Meir's cake *tree* is his own invention.
 - **No fighting or jealousy, enough for everyone (page 11):** Rambam, Hilchos Melachim 12:5.
-- **Lights shining out to the whole world (page 12):** echoes Yeshayahu 60:3, "Nations will walk by your light." The story does not quote it directly.
-- **"Hashem will build that one" (page 12):** Rashi on Sukkah 41a teaches that the third Beis HaMikdash will come down already built from Heaven. The Rambam (Hilchos Melachim 11:1) describes Mashiach building it. The story follows Rashi's view.
-- **Children playing in Yerushalayim (page 15):** Zechariah 8:5.
+- **Lights shining out to the whole world (page 13):** echoes Yeshayahu 60:3, "Nations will walk by your light." The story does not quote it directly.
+- **"Hashem will build that one" (page 13):** Rashi on Sukkah 41a teaches that the third Beis HaMikdash will come down already built from Heaven. The Rambam (Hilchos Melachim 11:1) describes Mashiach building it. The story follows Rashi's view.
+- **The great shofar and everyone coming home (page 12):** Yeshayahu 27:13.
+- **Children playing in Yerushalayim (page 16):** Zechariah 8:5.
 - **Epigraph:** Tehillim 126:1, sung before bentching on Shabbos and Yom Tov.
