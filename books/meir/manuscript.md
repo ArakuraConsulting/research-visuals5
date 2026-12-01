@@ -17,7 +17,7 @@ with cushions and chairs
 and anything at all.
 
 In Meir's house,  
-anything can be anything.
+everything is something.
 
 ### Page 02
 
@@ -48,6 +48,24 @@ of course.
 
 ### Page 04
 
+Meir does not have every toy.  
+But Meir never has nothing.
+
+If he only has chairs, he makes a train.  
+If he only has straws, he makes a castle.
+
+Once, he decided that three little bricks  
+were the racing toy he always wanted,  
+and he was the happiest boy in the whole world.
+
+The Mishnah asks, "Who is rich?"  
+And it answers,  
+"The one who is happy with what he has."
+
+That makes Meir very, very rich.
+
+### Page 05
+
 One day in cheder, Morah says,  
 "When Mashiach comes,  
 the whole world will be good."
@@ -59,7 +77,7 @@ Morah smiles.
 "Nobody has seen it yet.  
 But the Torah gives us hints."
 
-### Page 05
+### Page 06
 
 So Meir starts to build.
 
@@ -72,7 +90,7 @@ big enough for everybody,
 with the sun shining through every wall  
 in every color.
 
-### Page 06
+### Page 07
 
 The navi Yeshayahu says,  
 "All your children will learn from Hashem."
@@ -81,7 +99,7 @@ So Meir builds a cheder out of wooden blocks,
 where no one is too small  
 to ask a question.
 
-### Page 07
+### Page 08
 
 He builds a place for children who are sick.  
 He builds it slowly, out of pots and boxes,  
@@ -94,7 +112,7 @@ Because when Mashiach comes,
 Hashem will wipe away every tear,  
 and no one will need to get better anymore.
 
-### Page 08
+### Page 09
 
 The Gemara says the gates of Yerushalayim  
 will be made of precious stones.
@@ -103,7 +121,7 @@ So Meir finds every shiny thing in the house:
 the silver lids, the sparkly magnet tiles,  
 and the clear block he was saving.
 
-### Page 09
+### Page 10
 
 The navi says  
 the wolf will live with the lamb.
@@ -115,7 +133,7 @@ on the very same pillow.
 They look a little surprised.  
 But they look happy, too.
 
-### Page 10
+### Page 11
 
 Rabban Gamliel taught  
 that in those days,  
@@ -128,7 +146,7 @@ and he decides it grows cake.
 This is mostly because  
 Meir likes cake.
 
-### Page 11
+### Page 12
 
 The Rambam says that when Mashiach comes,  
 there will be no fighting and no jealousy,  
@@ -142,7 +160,7 @@ going all the way to Yerushalayim.
 
 Rafi gets the seat right behind the driver.
 
-### Page 12
+### Page 13
 
 The navi Yeshayahu says that on that day,  
 a great shofar will be blown,  
@@ -155,7 +173,7 @@ and points it at the stars.
 
 Just in case it's tonight.
 
-### Page 13
+### Page 14
 
 After Shabbos, Daddy helps Meir  
 unscrew the Shabbos lamps.
@@ -171,7 +189,7 @@ Meir leaves an empty space.
 "That is for the Beis HaMikdash," he whispers.  
 "Hashem will build that one."
 
-### Page 14
+### Page 15
 
 "Meir, it's bedtime," Mommy calls.
 
@@ -190,7 +208,7 @@ Meir thinks.
 "in here."  
 And he taps his head.
 
-### Page 15
+### Page 16
 
 The next morning, Meir sits down to play.  
 He picks up a block.  
@@ -203,10 +221,11 @@ and the wolf is friends with the lamb...
 
 what will he build then?
 
-If everything is already there,  
-what will he imagine?
+Meir always says everything is something.  
+But what will he imagine  
+when everything is already everything?
 
-### Page 16
+### Page 17
 
 Meir finds Daddy.  
 "When Mashiach comes,  
@@ -226,7 +245,7 @@ Daddy smiles.
 Maybe something nobody  
 has ever imagined."
 
-### Page 17
+### Page 18
 
 Meir holds the little red block  
 up to the window.  
@@ -244,15 +263,16 @@ And what will you?
 
 Each thing Meir builds comes from a real source. Please have these checked by your rav or editor before publication.
 
-- **Shuls coming to Eretz Yisrael (page 05):** Megillah 29a teaches that the shuls and batei midrash *of Bavel* will in the future be set up in Eretz Yisrael. The story widens this to "from all over the world," which is how it is often taught, but the Gemara's own wording names Bavel.
-- **All children learning from Hashem (page 06):** Yeshayahu 54:13.
-- **No more sickness, every tear wiped away (page 07):** Yeshayahu 25:8 (Hashem will wipe tears from every face); Yeshayahu 33:24 (no inhabitant will say "I am sick"); Yeshayahu 35:5-6 (the blind will see, the lame will leap).
-- **Gates of precious stones (page 08):** Bava Basra 75a, Rabbi Yochanan.
-- **The wolf and the lamb (page 09):** Yeshayahu 11:6. The Rambam (Hilchos Melachim 12:1) reads this as a metaphor for peace among nations; the story keeps it literal, the way a child would.
-- **Trees giving fruit every day (page 10):** Shabbos 30b, Rabban Gamliel. In the same passage he says the land itself will bring forth cakes. Meir's cake *tree* is his own invention.
-- **No fighting or jealousy, enough for everyone (page 11):** Rambam, Hilchos Melachim 12:5.
-- **Lights shining out to the whole world (page 13):** echoes Yeshayahu 60:3, "Nations will walk by your light." The story does not quote it directly.
-- **"Hashem will build that one" (page 13):** Rashi on Sukkah 41a teaches that the third Beis HaMikdash will come down already built from Heaven. The Rambam (Hilchos Melachim 11:1) describes Mashiach building it. The story follows Rashi's view.
-- **The great shofar and everyone coming home (page 12):** Yeshayahu 27:13.
-- **Children playing in Yerushalayim (page 16):** Zechariah 8:5.
+- **Who is rich? The one who is happy with what he has (page 4):** Pirkei Avos 4:1, Ben Zoma.
+- **Shuls coming to Eretz Yisrael (page 6):** Megillah 29a teaches that the shuls and batei midrash *of Bavel* will in the future be set up in Eretz Yisrael. The story widens this to "from all over the world," which is how it is often taught, but the Gemara's own wording names Bavel.
+- **All children learning from Hashem (page 7):** Yeshayahu 54:13.
+- **No more sickness, every tear wiped away (page 8):** Yeshayahu 25:8 (Hashem will wipe tears from every face); Yeshayahu 33:24 (no inhabitant will say "I am sick"); Yeshayahu 35:5-6 (the blind will see, the lame will leap).
+- **Gates of precious stones (page 9):** Bava Basra 75a, Rabbi Yochanan.
+- **The wolf and the lamb (page 10):** Yeshayahu 11:6. The Rambam (Hilchos Melachim 12:1) reads this as a metaphor for peace among nations; the story keeps it literal, the way a child would.
+- **Trees giving fruit every day (page 11):** Shabbos 30b, Rabban Gamliel. In the same passage he says the land itself will bring forth cakes. Meir's cake *tree* is his own invention.
+- **No fighting or jealousy, enough for everyone (page 12):** Rambam, Hilchos Melachim 12:5.
+- **The great shofar and everyone coming home (page 13):** Yeshayahu 27:13.
+- **Lights shining out to the whole world (page 14):** echoes Yeshayahu 60:3, "Nations will walk by your light." The story does not quote it directly.
+- **"Hashem will build that one" (page 14):** Rashi on Sukkah 41a teaches that the third Beis HaMikdash will come down already built from Heaven. The Rambam (Hilchos Melachim 11:1) describes Mashiach building it. The story follows Rashi's view.
+- **Children playing in Yerushalayim (page 17):** Zechariah 8:5.
 - **Epigraph:** Tehillim 126:1, sung before bentching on Shabbos and Yom Tov.
