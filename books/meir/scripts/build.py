@@ -8,10 +8,11 @@ s = json.load(open("story.json"))
 SHEET = (f"Create a character reference sheet for a children's picture book, landscape 16:9. {MEIR} Show Meir three times "
          f"on a plain cream background: front view standing and smiling, three-quarter view holding one red toy building brick, "
          f"and sitting cross-legged looking delighted. {STYLE}")
-RAFI_SHEET = (f"Create a character reference sheet for Meir's little brother in the same picture book and the same art style, "
-              f"landscape 16:9. {RAFI} Show Rafi three times on a plain cream background: standing and giggling, toddling with one "
-              f"wooden block in his hands, and sitting on the floor next to Meir (Meir exactly as in his approved character sheet), "
-              f"so their sizes are clear. {STYLE}")
+RAFI_SHEET = (f"Create a character reference sheet for Meir's little brother Rafi, in exactly the same soft watercolor "
+              f"picture-book style as Meir's attached character sheet, landscape 16:9, plain cream background. {RAFI} "
+              f"Show Rafi four times: standing and laughing with his whole face; toddling forward holding one wooden block in "
+              f"both hands; from behind, so the hair sprout and bobble are clearly visible; and sitting on the floor next to "
+              f"Meir (exactly as in his attached sheet) so their sizes are clear. {STYLE}")
 def page_prompt(p):
     extra = " Rafi must look exactly like his character sheet." if "Rafi" in p["scene"] else ""
     return (f"Next page of the same picture book, landscape 4:3. Keep Meir exactly the same as in the character sheet: same face, "
@@ -25,7 +26,7 @@ L = [f"# {s['title']}: Gemini illustration prompts\n", "## How to use these in t
  "4. If a picture is close but not right, reply in plain words (\"make him look more surprised\") rather than starting over.",
  "5. Download each finished page as `page01`, `page02`, and so on, and send them back to Claude.\n", "---\n",
  "## Prompt 0: Meir character sheet (approved)\n", "```", SHEET, "```\n",
- "## Prompt R: Rafi character sheet (make this before page 11; attach Meir's approved sheet)\n", "```", RAFI_SHEET, "```\n"]
+ "## Prompt R: Rafi character sheet (make this before page 3; attach Meir's approved sheet)\n", "```", RAFI_SHEET, "```\n"]
 for p in s["pages"]:
     L += [f"## Page {p['id']}  ({p['text'].splitlines()[0]})\n", "```", page_prompt(p), "```\n"]
 open("gemini-prompts.md", "w").write("\n".join(L))

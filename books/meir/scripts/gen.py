@@ -13,10 +13,14 @@ MEIR = ("Meir: a sturdy 4-year-old religious Jewish boy, exactly as in the appro
  "the elbows, a beige buttoned vest, beige knee-length shorts, white tzitzis strings hanging at both sides, brown socks, "
  "and grey-beige loafers.")
 
-RAFI = ("Rafi: Meir's little brother, a chubby, cheerful boy of about two and a half, clearly a little boy, not a girl. Round "
- "cherub face, very rosy cheeks, big brown eyes. Long, soft, wavy dark-brown hair, uncut as is the custom for Jewish boys "
- "before age three, usually tied up in a little topknot on top of his head. No kippah. A soft light-green short-sleeved top and matching shorts, bare feet "
- "or little socks. Smaller and rounder than Meir, drawn in exactly the same style.")
+RAFI = ("Rafi: Meir's little brother, about two and a half, clearly a little boy. Jewish boys traditionally do not cut their "
+ "hair until age three, which is the only reason his hair is long; in every other way he looks like a boy: boy's clothes, no "
+ "bows, no clips, no dresses, no pink. Very round, chubby face, full rosy cheeks, light olive skin, big sparkling dark-brown "
+ "eyes, thick dark eyebrows, and a huge open-mouthed laugh showing small baby teeth; cheeky and full of mischief. Thick, wavy, "
+ "dark-brown hair that would reach his shoulders, with a short fringe across his forehead; most of it is gathered into one "
+ "small sprout on the very top of his head, tied with a hair bobble that has two little round beads on it, and shorter wisps "
+ "fall loose around his face and neck. Sturdy, chubby toddler body with a round tummy, short legs, and dimpled hands; the top "
+ "of his head reaches about Meir's shoulder. A soft mint-green T-shirt, dark navy shorts, and small white velcro sneakers. No kippah.")
 
 def call(prompt, refs=(), aspect="4:3"):
     parts = []
