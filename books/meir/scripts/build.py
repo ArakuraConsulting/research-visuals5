@@ -36,7 +36,7 @@ for p in s["pages"]:
     L += [f"## Page {p['id']}  ({p['text'].splitlines()[0]})\n", "```", page_prompt(p), "```\n"]
 open("gemini-prompts.md", "w").write("\n".join(L))
 # manuscript
-M = [f"# {s['title']}\n", f"*{s['epigraph']}*\n", "---\n"]
+M = [f"# {s['title']}\n", "*Based on a true story*  \nWritten by Yael Simon\n", "*For Meir and Rafi*\n", f"*{s['epigraph']}*\n", "---\n"]
 for p in s["pages"]:
     M += [f"### Page {p['id']}\n", "\n\n".join("  \n".join(st.split("\n")) for st in p["text"].split("\n\n")) + "\n"]
 M.append(open("scripts/sources.md").read())

@@ -15,7 +15,8 @@ def md_inline(t):
 src = [l[2:] for l in open("scripts/sources.md").read().splitlines() if l.startswith("- ")]
 pages = []
 pages.append(f'''<section class="pg"><div class="panel cover"><div class="bricks"><i></i><i></i><i></i></div>
-<h1>What Will<br>Meir<br>Imagine?</h1><p class="by">Written by Yael Simon</p></div><div class="art"><img src="{cover}"></div></section>''')
+<h1>What Will<br>Meir<br>Imagine?</h1><p class="true">Based on a true story</p><p class="by">Written by Yael Simon</p></div><div class="art"><img src="{cover}"></div></section>''')
+pages.append('<section class="pg solo"><div class="ded"><p>For Meir and Rafi</p></div></section>')
 pages.append(f'''<section class="pg solo"><div class="epi"><p>{esc(s["epigraph"].rsplit(" (",1)[0])}</p><p class="ref">{esc("(" + s["epigraph"].rsplit(" (",1)[1])}</p></div></section>''')
 for p in s["pages"]:
     t = "".join(f"<p>{'<br>'.join(esc(l) for l in st.splitlines())}</p>" for st in p["text"].split("\n\n"))
@@ -41,9 +42,11 @@ body { margin: 0; font-family: "Nunito", sans-serif; color: #2a2f45; -webkit-pri
 .todo { width: 100%; height: 100%; display: grid; place-items: center; background: #efe6d4; color: #9a8f7a; font: 500 18pt "Fredoka", sans-serif }
 .cover h1 { font-family: "Fredoka", sans-serif; font-weight: 600; font-size: 40pt; line-height: 1.05; margin: 0; color: #2a2f45 }
 
+.true { font: italic 500 13pt "Nunito", sans-serif; color: #c9473f; margin-top: 0.12in }
 .by { font: 500 15pt "Nunito", sans-serif; color: #6a6f85; margin-top: 0.1in }
 .bricks { display: flex; gap: 6px } .bricks i { width: 34px; height: 20px; border-radius: 5px; background: #d8413a } .bricks i:nth-child(2){background:#f6c445} .bricks i:nth-child(3){background:#7fb6e6}
 .solo { justify-content: center; align-items: center }
+.ded { font: italic 500 24pt "Fredoka", sans-serif; text-align: center }
 .epi { max-width: 8in; text-align: center; font: 500 22pt/1.4 "Fredoka", sans-serif } .epi .ref { font: 400 13pt "Nunito", sans-serif; color: #7a7f95; margin-top: 0.15in }
 .notes > div { width: 13in; columns: 2; column-gap: 0.6in; font-size: 10.5pt; line-height: 1.45 }
 .notes h2 { column-span: all; font: 600 20pt "Fredoka", sans-serif; margin: 0 0 0.05in } .notes .lead { column-span: all; margin: 0 0 0.15in; color: #6a6f85 }

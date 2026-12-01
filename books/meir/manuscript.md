@@ -1,5 +1,10 @@
 # What Will Meir Imagine?
 
+*Based on a true story*  
+Written by Yael Simon
+
+*For Meir and Rafi*
+
 *"When Hashem brought back the exiles of Zion, we were like dreamers." (Tehillim 126:1)*
 
 ---
@@ -11,7 +16,7 @@ He has a kippah that slides when he runs,
 tzitzis that dance when he jumps,  
 and a head full of buildings.
 
-He builds with blocks and bricks and magnet tiles,  
+He builds with blocks and bricks and magnatiles,  
 with pots and spoons and straws,  
 with cushions and chairs  
 and anything at all.
@@ -21,7 +26,7 @@ everything is something.
 
 ### Page 02
 
-To everyone else, it is a tower of magnet tiles,  
+To everyone else, it is a tower of magnatiles,  
 taller than Meir himself.  
 Red, yellow, green, blue.
 
@@ -84,7 +89,7 @@ The Gemara says that one day,
 the shuls from all over the world  
 will come to Eretz Yisrael.
 
-So Meir builds a shul out of magnet tiles,  
+So Meir builds a shul out of magnatiles,  
 big enough for everybody,  
 with the sun shining through every wall  
 in every color.
@@ -117,7 +122,7 @@ The Gemara says the gates of Yerushalayim
 will be made of precious stones.
 
 So Meir finds every shiny thing in the house:  
-the silver lids, the sparkly magnet tiles,  
+the silver lids, the sparkly magnatiles,  
 and the clear block he was saving.
 
 ### Page 10
