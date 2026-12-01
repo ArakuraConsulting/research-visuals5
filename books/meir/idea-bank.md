@@ -7,7 +7,8 @@ From family photos and videos. Ones already in the book are marked.
 - **In the book, p.3:** cardboard box ship with grabber-stick wheel and Rafi; tower fan full of straws; colander helmet
 - **In the book, p.4:** a few bricks decided to be a toy he doesn't have (from the voice note)
 - **In the book, p.11:** can of straws as a tree
-- **In the book, p.12:** chairs laid on the floor as a train
+- **In the book, p.10:** chairs lined up as a train, with the table as the engine
+- **In the book, p.12:** car seats lined up on the kitchen floor as a bus, Rafi driving
 - **In the book, p.13:** toy shopping cart upside down on the car roof at night
 - **In the book, p.14:** Shabbos lamps and boards stacked into a glowing tower
 - **Not yet used:**
@@ -18,6 +19,5 @@ From family photos and videos. Ones already in the book are marked.
   - laundry basket upside down on the sofa, cushions leaning around it, remote on top (a fortress?)
   - brushes, broom, cooler box and cable reel hung on the balcony railings (a machine or crane?)
   - two blue ride-on cars propped on the armchairs; ride-on cars and office chairs lined up
-  - two car seats on the kitchen floor as a car, with Rafi
   - suitcases standing up like buildings
   - at Daddy's desk with big headphones, a cassette player and cables, beside the seforim (a radio station?)

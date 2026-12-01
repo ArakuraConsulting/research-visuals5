@@ -151,13 +151,16 @@ The Rambam says that when Mashiach comes,
 there will be no fighting and no jealousy,  
 because there will be enough for everyone.
 
-So Meir lays every chair in the house  
-on the floor in a long, long row.  
-It is a train,  
-with a seat for everybody,  
-going all the way to Yerushalayim.
+So Meir lines up the car seats  
+on the kitchen floor, one behind the other.  
+It is a bus to Yerushalayim,  
+with a seat for everybody.
 
-Rafi gets the seat right behind the driver.
+Rafi wants to drive.  
+So Meir lets him.
+
+When there is enough for everyone,  
+there are enough turns, too.
 
 ### Page 13
 
