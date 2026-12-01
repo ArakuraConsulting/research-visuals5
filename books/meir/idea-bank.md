@@ -4,13 +4,14 @@ From family photos and videos. Ones already in the book are marked.
 
 - **In the book, p.1:** magnet tiles, bricks, wooden blocks, pots, spoons, straws, cushions
 - **In the book, p.2:** magnet-tile tower taller than Meir
-- **In the book, p.3:** cushion stack with grabber-stick wheel; cardboard box boat with Rafi; tower fan full of straws; colander helmet
+- **In the book, p.3:** cardboard box ship with grabber-stick wheel and Rafi; tower fan full of straws; colander helmet
 - **In the book, p.4:** a few bricks decided to be a toy he doesn't have (from the voice note)
 - **In the book, p.11:** can of straws as a tree
 - **In the book, p.12:** chairs laid on the floor as a train
 - **In the book, p.13:** toy shopping cart upside down on the car roof at night
 - **In the book, p.14:** Shabbos lamps and boards stacked into a glowing tower
 - **Not yet used:**
+  - stack of cushions on the armchair as a ship (page 3 now uses the box instead)
   - toothbrush and snake toy hanging on a drawer handle (was a cable car on p.3)
   - garden chairs with wire grid panels across the top and sides (looks like a sukkah or a house)
   - clear plastic cups placed in a trail across the patio

@@ -32,10 +32,9 @@ and a king inside who is very, very kind.
 
 ### Page 03
 
-A pile of cushions is a ship,  
-and a grabber stick is the wheel.
-
-A big cardboard box is a boat for two,  
+A cardboard box is a ship,  
+and a grabber stick is the wheel.  
+There is room for two,  
 so his little brother Rafi can come too.
 
 The fan with straws poking out of it  
