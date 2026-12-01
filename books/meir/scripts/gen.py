@@ -7,11 +7,11 @@ STYLE = ("Style: a warm, gentle picture-book illustration for a Jewish preschool
  "cheeks, small button noses, big shining dark eyes, soft happy expressions. Bright, cheerful, wholesome colors with a "
  "cozy glow. Imagined scenes are painted in a softer, luminous, dreamy layer with a light sparkle so the reader can tell "
  "what is real and what Meir imagines. Absolutely no words, letters, captions, or text anywhere in the image.")
-MEIR = ("Meir: a sturdy 4-year-old religious Jewish boy who clearly looks four, not a toddler. Round face, full rosy cheeks, "
- "warm hazel-brown eyes that crinkle when he smiles, and a wide, cheeky grin showing small teeth. Short, straight dark-brown "
- "hair, cut close on the sides, with a soft fringe falling forward over his forehead; no long curly side locks. A small white "
- "crocheted kippah sitting toward the back of his head. A white button shirt with the sleeves rolled to the elbows, a beige "
- "buttoned vest, beige knee-length shorts, white tzitzis strings hanging at his side, brown socks, and light grey-beige suede loafers.")
+MEIR = ("Meir: a sturdy 4-year-old religious Jewish boy, exactly as in the approved character sheet. Round face, full rosy "
+ "cheeks, warm brown eyes, and a wide happy grin showing small teeth. Short, straight dark-brown hair with a soft fringe over "
+ "his forehead; no side curls. A small white crocheted kippah with a stitched rim. A white shirt with the sleeves rolled to "
+ "the elbows, a beige buttoned vest, beige knee-length shorts, white tzitzis strings hanging at both sides, brown socks, "
+ "and grey-beige loafers.")
 
 def call(prompt, refs=(), aspect="4:3"):
     parts = []

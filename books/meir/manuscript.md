@@ -9,12 +9,19 @@
 Meir is four.  
 He has a kippah that slides when he runs,  
 tzitzis that dance when he jumps,  
-and a big blue bin of building blocks  
-under the window.
+and a head full of buildings.
+
+He builds with blocks and bricks and magnet tiles,  
+with pots and spoons and straws,  
+with cushions and chairs  
+and anything at all.
+
+In Meir's house,  
+anything can be anything.
 
 ### Page 02
 
-To everyone else, it is a tower.  
+To everyone else, it is a tower of bricks.  
 Red, yellow, red, blue.
 
 But Meir closes one eye,  
@@ -24,12 +31,16 @@ and a king inside who is very, very kind.
 
 ### Page 03
 
-A box is a boat.  
-A blanket is a mountain.  
-The space under the table is a cave,  
-and inside the cave a lion is sleeping.  
-He is a very polite lion.  
-He always says please.
+A pile of cushions is a ship,  
+and a grabber stick is the wheel.
+
+The drawer handle is a cable car,  
+and the toothbrush is riding it  
+all the way up the mountain.
+
+And Mommy's colander?  
+That is a space helmet,  
+of course.
 
 ### Page 04
 
@@ -52,22 +63,24 @@ The Gemara says that one day,
 the shuls from all over the world  
 will come to Eretz Yisrael.
 
-So Meir builds a shul big enough for everybody,  
-with a window for every star.
+So Meir builds a shul out of magnet tiles,  
+big enough for everybody,  
+with the sun shining through every wall  
+in every color.
 
 ### Page 06
 
 The navi Yeshayahu says,  
 "All your children will learn from Hashem."
 
-So Meir builds a cheder  
+So Meir builds a cheder out of wooden blocks,  
 where no one is too small  
 to ask a question.
 
 ### Page 07
 
 He builds a place for children who are sick.  
-He builds it slowly, one brick at a time,  
+He builds it slowly, out of pots and boxes,  
 because it matters.
 
 Then he looks at it again  
@@ -82,8 +95,9 @@ and no one will need to get better anymore.
 The Gemara says the gates of Yerushalayim  
 will be made of precious stones.
 
-So Meir uses all his shiniest blocks.  
-Even the clear one he was saving.
+So Meir finds every shiny thing in the house:  
+the silver lids, the sparkly magnet tiles,  
+and the clear block he was saving.
 
 ### Page 09
 
@@ -103,8 +117,9 @@ Rabban Gamliel taught
 that in those days,  
 trees will give fruit every single day.
 
-Meir adds a tree  
-that grows cake.
+So Meir makes a tree  
+out of a can and a bunch of straws,  
+and he decides it grows cake.
 
 This is mostly because  
 Meir likes cake.
@@ -115,11 +130,20 @@ The Rambam says that when Mashiach comes,
 there will be no fighting and no jealousy,  
 because there will be enough for everyone.
 
-So Meir builds a long, long bridge,  
-so that everyone can reach everyone,  
-and everyone can help.
+So Meir lays every chair in the house  
+on the floor in a long, long row.  
+It is a train,  
+with a seat for everybody,  
+going all the way to Yerushalayim.
 
 ### Page 12
+
+After Shabbos, Daddy helps Meir  
+unscrew the Shabbos lamps.
+
+Meir stacks them up high,  
+with the lights on top,  
+shining out to the whole world.
 
 And at the very top,  
 in the tallest, most careful place of all,  
@@ -208,6 +232,7 @@ Each thing Meir builds comes from a real source. Please have these checked by yo
 - **The wolf and the lamb (page 09):** Yeshayahu 11:6. The Rambam (Hilchos Melachim 12:1) reads this as a metaphor for peace among nations; the story keeps it literal, the way a child would.
 - **Trees giving fruit every day (page 10):** Shabbos 30b, Rabban Gamliel. In the same passage he says the land itself will bring forth cakes. Meir's cake *tree* is his own invention.
 - **No fighting or jealousy, enough for everyone (page 11):** Rambam, Hilchos Melachim 12:5.
+- **Lights shining out to the whole world (page 12):** echoes Yeshayahu 60:3, "Nations will walk by your light." The story does not quote it directly.
 - **"Hashem will build that one" (page 12):** Rashi on Sukkah 41a teaches that the third Beis HaMikdash will come down already built from Heaven. The Rambam (Hilchos Melachim 11:1) describes Mashiach building it. The story follows Rashi's view.
 - **Children playing in Yerushalayim (page 15):** Zechariah 8:5.
 - **Epigraph:** Tehillim 126:1, sung before bentching on Shabbos and Yom Tov.

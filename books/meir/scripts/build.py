@@ -1,0 +1,38 @@
+"""Rebuild manuscript.md, gemini-prompts.md and the data inside book.html from story.json."""
+import json, os, re, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+from gen import STYLE, MEIR
+os.chdir(ROOT)
+s = json.load(open("story.json"))
+SHEET = (f"Create a character reference sheet for a children's picture book, landscape 16:9. {MEIR} Show Meir three times "
+         f"on a plain cream background: front view standing and smiling, three-quarter view holding one red toy building brick, "
+         f"and sitting cross-legged looking delighted. {STYLE}")
+def page_prompt(p):
+    return (f"Next page of the same picture book, landscape 4:3. Keep Meir exactly the same as in the character sheet: same face, "
+            f"hair, kippah, clothes, and art style. Scene: {p['scene']} Leave a calm, softly colored area near the top or one side "
+            f"where story text will go. {STYLE}")
+# prompts
+L = [f"# {s['title']}: Gemini illustration prompts\n", "## How to use these in the Gemini app\n",
+ "1. Open a **new** Gemini chat and choose **Create images** (Nano Banana Pro). Keep every page in this **same chat** so Meir stays consistent.",
+ "2. Meir's character sheet is approved. In the same chat, keep going page by page; in a new chat, attach the approved sheet first.",
+ "3. Paste each page prompt in order. If Meir starts to drift, **attach the saved character sheet** and add: *Keep Meir exactly like the attached reference.*",
+ "4. If a picture is close but not right, reply in plain words (\"make him look more surprised\") rather than starting over.",
+ "5. Download each finished page as `page01`, `page02`, and so on, and send them back to Claude.\n", "---\n",
+ "## Prompt 0: Meir character sheet\n", "```", SHEET, "```\n"]
+for p in s["pages"]:
+    L += [f"## Page {p['id']}  ({p['text'].splitlines()[0]})\n", "```", page_prompt(p), "```\n"]
+open("gemini-prompts.md", "w").write("\n".join(L))
+# manuscript
+M = [f"# {s['title']}\n", f"*{s['epigraph']}*\n", "---\n"]
+for p in s["pages"]:
+    M += [f"### Page {p['id']}\n", "\n\n".join("  \n".join(st.split("\n")) for st in p["text"].split("\n\n")) + "\n"]
+M.append(open("scripts/sources.md").read())
+open("manuscript.md", "w").write("\n".join(M))
+# book.html data
+pages = [dict(p, prompt=page_prompt(p)) for p in s["pages"]]
+data = json.dumps({"title": s["title"], "epigraph": s["epigraph"], "sheet": SHEET, "pages": pages}, ensure_ascii=False).replace("</", "<\\/")
+h = open("book.html").read()
+h = re.sub(r'(<script id="data" type="application/json">).*?(</script>)', lambda m: m.group(1) + data + m.group(2), h, count=1, flags=re.S)
+open("book.html", "w").write(h)
+print("built")
