@@ -76,7 +76,7 @@ document.getElementById('t').textContent=D.title;
 document.getElementById('e').textContent=D.epigraph;
 const book=document.getElementById('book');
 const MISSING=['01','02','03','04','08','12','13','16'];
-const IMAGES=['01','02','03','04','05','06','07','08','09','10','11','12'];
+const IMAGES=['01','02','03','04','05','06','07','08','09','10','11','12','13'];
 function copyBtn(text){const b=document.createElement('button');b.textContent='Copy prompt';b.onclick=()=>{const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy prompt',1500)};if(navigator.clipboard){navigator.clipboard.writeText(text).then(done).catch(()=>sel(b))}else sel(b)};return b}
 function sel(b){const pre=b.parentElement.querySelector('pre');const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected: press copy'}
 function spread({id,label,text,scene,prompt,audio,sheet}){
