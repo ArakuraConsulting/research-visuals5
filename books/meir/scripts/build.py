@@ -14,13 +14,15 @@ RAFI_SHEET = (f"Create a character reference sheet for Meir's little brother Raf
               f"both hands; from behind, so the hair sprout and bobble are clearly visible; and sitting on the floor next to "
               f"Meir (exactly as in his attached sheet) so their sizes are clear. {STYLE}")
 def page_prompt(p):
+    jer = (" JERUSALEM RULE: whenever Jerusalem appears, show golden Jerusalem-stone walls, houses and the Kotel only. Never show "
+           "the Dome of the Rock, Al-Aqsa, or any gold or silver dome, mosque, minaret or crescent." if re.search(r"Jerusalem|Yerushalayim|Beis HaMikdash", p["scene"]) else "")
     extra = " Rafi must look exactly like his character sheet." if "Rafi" in p["scene"] else ""
     return (f"Next page of the same picture book, widescreen 16:9. CHARACTER LOCK: the attached character sheets are the only "
             f"reference for how the children look. Copy Meir exactly from his sheet: a 4-year-old with a big round head, very round "
             f"face, full round cheeks, big round shining eyes, short chubby body and short legs (head about one quarter of his height), "
             f"short dark-brown hair with a soft fringe, a small white crocheted kippah on the back of his head. Do not make him older, "
             f"taller, slimmer, or give him a longer face. Scene: {p['scene']} Leave a calm, softly colored area near the top or one side "
-            f"where story text will go.{extra} {STYLE}")
+            f"where story text will go.{extra}{jer} {STYLE}")
 # prompts
 L = [f"# {s['title']}: Gemini illustration prompts\n", "## How to use these in the Gemini app\n",
  "1. Open a **new** Gemini chat and choose **Create images** (Nano Banana Pro). Keep every page in this **same chat** so Meir stays consistent.",
