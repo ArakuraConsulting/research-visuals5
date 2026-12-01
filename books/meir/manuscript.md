@@ -1,0 +1,213 @@
+# What Will Meir Imagine?
+
+*"When Hashem brought back the exiles of Zion, we were like dreamers." (Tehillim 126:1)*
+
+---
+
+### Page 01
+
+Meir is four.  
+He has a kippah that slides when he runs,  
+tzitzis that dance when he jumps,  
+and a big blue bin of building blocks  
+under the window.
+
+### Page 02
+
+To everyone else, it is a tower.  
+Red, yellow, red, blue.
+
+But Meir closes one eye,  
+and the tower becomes a castle,  
+with a flag on top  
+and a king inside who is very, very kind.
+
+### Page 03
+
+A box is a boat.  
+A blanket is a mountain.  
+The space under the table is a cave,  
+and inside the cave a lion is sleeping.  
+He is a very polite lion.  
+He always says please.
+
+### Page 04
+
+One day in cheder, Morah says,  
+"When Mashiach comes,  
+the whole world will be good."
+
+Meir raises his hand.  
+"What will it look like?"
+
+Morah smiles.  
+"Nobody has seen it yet.  
+But the Torah gives us hints."
+
+### Page 05
+
+So Meir starts to build.
+
+The Gemara says that one day,  
+the shuls from all over the world  
+will come to Eretz Yisrael.
+
+So Meir builds a shul big enough for everybody,  
+with a window for every star.
+
+### Page 06
+
+The navi Yeshayahu says,  
+"All your children will learn from Hashem."
+
+So Meir builds a cheder  
+where no one is too small  
+to ask a question.
+
+### Page 07
+
+He builds a place for children who are sick.  
+He builds it slowly, one brick at a time,  
+because it matters.
+
+Then he looks at it again  
+and turns it into a garden.
+
+Because when Mashiach comes,  
+Hashem will wipe away every tear,  
+and no one will need to get better anymore.
+
+### Page 08
+
+The Gemara says the gates of Yerushalayim  
+will be made of precious stones.
+
+So Meir uses all his shiniest blocks.  
+Even the clear one he was saving.
+
+### Page 09
+
+The navi says  
+the wolf will live with the lamb.
+
+So Meir puts his toy wolf  
+and his toy lamb  
+on the very same pillow.
+
+They look a little surprised.  
+But they look happy, too.
+
+### Page 10
+
+Rabban Gamliel taught  
+that in those days,  
+trees will give fruit every single day.
+
+Meir adds a tree  
+that grows cake.
+
+This is mostly because  
+Meir likes cake.
+
+### Page 11
+
+The Rambam says that when Mashiach comes,  
+there will be no fighting and no jealousy,  
+because there will be enough for everyone.
+
+So Meir builds a long, long bridge,  
+so that everyone can reach everyone,  
+and everyone can help.
+
+### Page 12
+
+And at the very top,  
+in the tallest, most careful place of all,  
+Meir leaves an empty space.
+
+"That is for the Beis HaMikdash," he whispers.  
+"Hashem will build that one."
+
+### Page 13
+
+"Meir, it's bedtime," Ima calls.
+
+She stops in the doorway.  
+The city fills the whole floor.
+
+"What is it?" she asks.
+
+"It's Mashiach," says Meir.  
+"It's what it looks like."
+
+"How do you know?"
+
+Meir thinks.  
+"Because I've been there," he says,  
+"in here."  
+And he taps his head.
+
+### Page 14
+
+The next morning, Meir sits down to play.  
+He picks up a block.  
+And then he stops.
+
+If Mashiach comes,  
+and everyone is healthy,  
+and every shul is full,  
+and the wolf is friends with the lamb...
+
+what will he build then?
+
+If everything is already there,  
+what will he imagine?
+
+### Page 15
+
+Meir finds Abba.  
+"When Mashiach comes,  
+will there still be playing?"
+
+Abba takes out his Tanach  
+and turns the pages.  
+"The navi Zechariah says  
+the streets of Yerushalayim  
+will be full of boys and girls,  
+playing."
+
+"Playing what?"
+
+Abba smiles.  
+"That, I don't know.  
+Maybe something nobody  
+has ever imagined."
+
+### Page 16
+
+Meir holds the little red block  
+up to the window.  
+It is small.  
+It could be anything.
+
+What will Meir imagine  
+when Mashiach comes?
+
+And what will you?
+
+---
+
+## For grown-ups: the sources behind Meir's city
+
+Each thing Meir builds comes from a real source. Please have these checked by your rav or editor before publication.
+
+- **Shuls coming to Eretz Yisrael (page 05):** Megillah 29a teaches that the shuls and batei midrash *of Bavel* will in the future be set up in Eretz Yisrael. The story widens this to "from all over the world," which is how it is often taught, but the Gemara's own wording names Bavel.
+- **All children learning from Hashem (page 06):** Yeshayahu 54:13.
+- **No more sickness, every tear wiped away (page 07):** Yeshayahu 25:8 (Hashem will wipe tears from every face); Yeshayahu 33:24 (no inhabitant will say "I am sick"); Yeshayahu 35:5-6 (the blind will see, the lame will leap).
+- **Gates of precious stones (page 08):** Bava Basra 75a, Rabbi Yochanan.
+- **The wolf and the lamb (page 09):** Yeshayahu 11:6. The Rambam (Hilchos Melachim 12:1) reads this as a metaphor for peace among nations; the story keeps it literal, the way a child would.
+- **Trees giving fruit every day (page 10):** Shabbos 30b, Rabban Gamliel. In the same passage he says the land itself will bring forth cakes. Meir's cake *tree* is his own invention.
+- **No fighting or jealousy, enough for everyone (page 11):** Rambam, Hilchos Melachim 12:5.
+- **"Hashem will build that one" (page 12):** Rashi on Sukkah 41a teaches that the third Beis HaMikdash will come down already built from Heaven. The Rambam (Hilchos Melachim 11:1) describes Mashiach building it. The story follows Rashi's view.
+- **Children playing in Yerushalayim (page 15):** Zechariah 8:5.
+- **Epigraph:** Tehillim 126:1, sung before bentching on Shabbos and Yom Tov.
