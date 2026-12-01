@@ -7,9 +7,11 @@ STYLE = ("Style: a warm, gentle picture-book illustration for a Jewish preschool
  "cheeks, small button noses, big shining dark eyes, soft happy expressions. Bright, cheerful, wholesome colors with a "
  "cozy glow. Imagined scenes are painted in a softer, luminous, dreamy layer with a light sparkle so the reader can tell "
  "what is real and what Meir imagines. Absolutely no words, letters, captions, or text anywhere in the image.")
-MEIR = ("Meir: a 4-year-old religious Jewish boy with a very round cherubic face, rosy cheeks, big dark brown eyes, "
- "short soft light-brown curly hair with small curly peyos by his ears, a navy blue velvet kippah, a white button shirt, "
- "white tzitzis fringes hanging at his waist, navy pants, and small brown shoes.")
+MEIR = ("Meir: a sturdy 4-year-old religious Jewish boy who clearly looks four, not a toddler. Round face, full rosy cheeks, "
+ "warm hazel-brown eyes that crinkle when he smiles, and a wide, cheeky grin showing small teeth. Short, straight dark-brown "
+ "hair, cut close on the sides, with a soft fringe falling forward over his forehead; no long curly side locks. A small white "
+ "crocheted kippah sitting toward the back of his head. A white button shirt with the sleeves rolled to the elbows, a beige "
+ "buttoned vest, beige knee-length shorts, white tzitzis strings hanging at his side, brown socks, and light grey-beige suede loafers.")
 
 def call(prompt, refs=(), aspect="4:3"):
     parts = []
@@ -33,7 +35,7 @@ def sheet():
 def page(pg):
     ref = os.path.join(IMG, "meir_ref.png")
     p = (f"Illustrate one page of a children's picture book. Keep Meir exactly as he looks in the reference image "
-         f"(same face, hair, peyos, kippah, clothes, art style). {MEIR}\nScene: {pg['scene']}\n"
+         f"(same face, hair, kippah, clothes, art style). {MEIR}\nScene: {pg['scene']}\n"
          f"Leave a calm, softly colored area near the top or one side where story text could be placed later. {STYLE}")
     for attempt in range(3):
         try:

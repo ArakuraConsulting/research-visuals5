@@ -130,7 +130,7 @@ Meir leaves an empty space.
 
 ### Page 13
 
-"Meir, it's bedtime," Ima calls.
+"Meir, it's bedtime," Mommy calls.
 
 She stops in the doorway.  
 The city fills the whole floor.
@@ -165,11 +165,11 @@ what will he imagine?
 
 ### Page 15
 
-Meir finds Abba.  
+Meir finds Daddy.  
 "When Mashiach comes,  
 will there still be playing?"
 
-Abba takes out his Tanach  
+Daddy takes out his Tanach  
 and turns the pages.  
 "The navi Zechariah says  
 the streets of Yerushalayim  
@@ -178,7 +178,7 @@ playing."
 
 "Playing what?"
 
-Abba smiles.  
+Daddy smiles.  
 "That, I don't know.  
 Maybe something nobody  
 has ever imagined."
