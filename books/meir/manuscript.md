@@ -65,7 +65,7 @@ That makes Meir very, very rich.
 
 ### Page 05
 
-One day in cheder, Morah says,  
+One day in class, Morah says,  
 "When Mashiach comes,  
 the whole world will be good."
 
