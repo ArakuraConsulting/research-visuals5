@@ -62,11 +62,12 @@ Once, he decided that three little bricks
 were the racing toy he always wanted,  
 and he was the happiest boy in the whole world.
 
-The Mishnah asks, "Who is rich?"  
-And it answers,  
-"The one who is happy with what he has."
+Daddy laughs.  
+"You know who is rich, Meir?  
+The one who is happy with what he has."
 
-That makes Meir very, very rich.
+Meir looks at his three little bricks.  
+He feels very, very rich.
 
 ### Page 05
 
@@ -85,7 +86,7 @@ But the Torah gives us hints."
 
 So Meir starts to build.
 
-The Gemara says that one day,  
+He has heard that one day,  
 the shuls from all over the world  
 will come to Eretz Yisrael.
 
@@ -96,8 +97,8 @@ in every color.
 
 ### Page 07
 
-The navi Yeshayahu says,  
-"All your children will learn from Hashem."
+Morah says that one day,  
+all the children will learn from Hashem.
 
 So Meir builds a school out of wooden blocks,  
 where no one is too small  
@@ -118,7 +119,7 @@ and no one will need to get better anymore.
 
 ### Page 09
 
-The Gemara says the gates of Yerushalayim  
+The gates of Yerushalayim, Daddy says,  
 will be made of precious stones.
 
 So Meir finds every shiny thing in the house:  
@@ -127,8 +128,9 @@ and the clear block he was saving.
 
 ### Page 10
 
-The navi says  
-the wolf will live with the lamb.
+When Mashiach comes,  
+even the wolf and the lamb  
+will be friends.
 
 So Meir puts his toy wolf  
 and his toy lamb  
@@ -139,9 +141,9 @@ But they look happy, too.
 
 ### Page 11
 
-Rabban Gamliel taught  
-that in those days,  
-trees will give fruit every single day.
+In those days,  
+the trees will give fruit  
+every single day.
 
 So Meir makes a tree  
 out of a can and a bunch of straws,  
@@ -152,9 +154,10 @@ Meir likes cake.
 
 ### Page 12
 
-The Rambam says that when Mashiach comes,  
-there will be no fighting and no jealousy,  
-because there will be enough for everyone.
+When Mashiach comes,  
+there will be enough of everything  
+for everyone.  
+Nobody will need to grab.
 
 So Meir lines up the car seats  
 on the kitchen floor, one behind the other.  
