@@ -23,7 +23,7 @@ for pid, text in items:
             if e.code == 429 and "PerMinute" in msg:
                 delay = int((re.findall(r'"retryDelay": "(\d+)s"', msg) or ["60"])[0]) + 5
                 print(pid, "waiting", delay, "s", flush=True); time.sleep(delay); continue
-            print(pid, "STOP", e.code, msg[:200].replace("\n", " "), flush=True); sys.exit(0)
+            print(pid, "STOP", e.code, re.findall(r"quotaId.: .([A-Za-z-]+)", msg), msg[:120].replace("\n", " "), flush=True); sys.exit(0)
     if d is None: print(pid, "STOP retries"); sys.exit(0)
     pcm = base64.b64decode(d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
     w = wave.open("audio/" + OUT + "/tmp.wav", "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm); w.close()
