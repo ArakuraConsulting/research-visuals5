@@ -90,8 +90,8 @@ were the racing toy he always wanted,
 and he was the happiest boy in the whole world.
 
 Daddy laughs.
-"You know who is rich, Meir?
-The one who is happy with what he has."
+"Someone who is happy with what he has," he says,
+"is the richest person in the world."
 
 Meir looks at his three little bricks.
 He feels very, very rich.
@@ -155,7 +155,7 @@ and the clear block he was saving.
 
 [Page 10]
 
-When Mashiach comes,
+Someday,
 even the wolf and the lamb
 will be friends.
 
@@ -181,10 +181,11 @@ Meir likes cake.
 
 [Page 12]
 
-When Mashiach comes,
+One day,
 there will be enough of everything
 for everyone.
 Nobody will need to grab.
+Not even Rafi.
 
 So Meir lines up the car seats
 on the kitchen floor, one behind the other.
@@ -194,8 +195,8 @@ with a seat for everybody.
 Rafi wants to drive.
 So Meir lets him.
 
-When there is enough for everyone,
-there are enough turns, too.
+There are enough turns for everyone.
+(Rafi takes three.)
 
 [Page 13]
 
