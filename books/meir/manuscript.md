@@ -295,10 +295,10 @@ Each thing Meir builds comes from a real source. Please have these checked by yo
 
 **Back cover or final page:**
 
-Yael Simon writes for children and for grown-ups from her home in London. Her first children's story was published by Hachai Publishing, and she is the author of The Art of the Deal with God: Confidence Companion. She comes from a long line of storytellers.
+Yael Simon is a writer, strategist and speaker based in London, and storytelling is woven into all her work. Her first children's story was published by Hachai Publishing. Her writing has appeared in The Times of Israel and The Jerusalem Post Magazine, and she is the author of The Art of the Deal with God: Confidence Companion.
 
 **Jacket flap or inside page:**
 
-Yael Simon is a writer, strategist and speaker based in London. Her working life is spent advising families, foundations and governments on where their money goes and what it builds. The rest of it is spent writing.
+Yael Simon is a writer, strategist and speaker based in London. She advises families, foundations and governments on where their money goes and what it builds, and storytelling is woven into all her work.
 
-Her first children's story was published by Hachai Publishing. She is the author of The Art of the Deal with God: Confidence Companion, and her writing has appeared in The Times of Israel and the Jerusalem Post Magazine. She speaks to audiences around the world, and she comes from a family of Baghdadi Jews whose stories she has been retelling since she was small.
+Her first children's story was published by Hachai Publishing. Her writing has appeared in The Times of Israel and The Jerusalem Post Magazine, and she is the author of The Art of the Deal with God: Confidence Companion. She speaks to audiences around the world on faith, confidence, self-worth and women in business, and she comes from a family of Baghdadi Jews whose stories she has been retelling since she was small.
