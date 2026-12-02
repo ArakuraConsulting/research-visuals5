@@ -289,6 +289,9 @@ Each thing Meir builds comes from a real source. Please have these checked by yo
 - **Epigraph:** Tehillim 126:1, sung before bentching on Shabbos and Yom Tov.
 
 
+**Meir's hoodie:** The beaded hoodie Meir wears throughout this book comes from STUDD by Gabby, a bespoke mental health and happiness brand sold worldwide. Its vision of inner joy and happiness is the same idea at the heart of this story: Who is rich? The one who is happy with what he has.
+
+
 ---
 
 ## About the author
