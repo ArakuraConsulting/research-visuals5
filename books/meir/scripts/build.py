@@ -40,6 +40,8 @@ M = [f"# {s['title']}\n", "*Based on a true story*  \nWritten by Yael Simon\n", 
 for p in s["pages"]:
     M += [f"### Page {p['id']}\n", "\n\n".join("  \n".join(st.split("\n")) for st in p["text"].split("\n\n")) + "\n"]
 M.append(open("scripts/sources.md").read())
+au = json.load(open("scripts/author.json"))
+M.append("\n---\n\n## About the author\n\n**Back cover or final page:**\n\n" + au["back"] + "\n\n**Jacket flap or inside page:**\n\n" + au["flap"] + "\n")
 open("manuscript.md", "w").write("\n".join(M))
 # book.html data
 pages = [dict(p, prompt=page_prompt(p)) for p in s["pages"]]
