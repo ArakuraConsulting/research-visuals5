@@ -7,11 +7,14 @@ STYLE = ("Style: a warm, gentle picture-book illustration for a Jewish preschool
  "cheeks, small button noses, big shining dark eyes, soft happy expressions. Bright, cheerful, wholesome colors with a "
  "cozy glow. Imagined scenes are painted in a softer, luminous, dreamy layer with a light sparkle so the reader can tell "
  "what is real and what Meir imagines. Absolutely no words, letters, captions, or text anywhere in the image.")
-MEIR = ("Meir: a sturdy 4-year-old religious Jewish boy, exactly as in the approved character sheet. Round face, full rosy "
- "cheeks, warm brown eyes, and a wide happy grin showing small teeth. Short, straight dark-brown hair with a soft fringe over "
- "his forehead; no side curls. A small white crocheted kippah with a stitched rim. A white shirt with the sleeves rolled to "
- "the elbows, a beige buttoned vest, beige knee-length shorts, white tzitzis strings hanging at both sides, brown socks, "
- "and grey-beige loafers.")
+MEIR = ("Meir: a cool, sturdy 4-year-old religious Jewish boy, exactly as in the approved character sheet. Round face, full rosy "
+ "cheeks, big dark-brown eyes, thick dark eyebrows, and a wide cheeky grin showing small teeth. Very short dark-brown hair, "
+ "clipped close at the sides with a little more on top; no side curls. A smooth sky-blue cloth kippah. A loose, cornflower-blue "
+ "pullover hoodie: small yellow peace-sign prints on the hood; the edge of the hood laced all the way round with a blue cord "
+ "threaded with tiny sports-ball beads (basketballs, baseballs, tennis balls, footballs) and star beads; two long drawstrings "
+ "strung with bright beads, sports-ball beads and a few plain white letter beads, each ending in an orange star bead; and a small "
+ "round sunny beach badge on the chest (a palm tree, a smiling sun and the sea, with no words). Long white tzitzis strings hang "
+ "below the hoodie on both sides. Black skinny jeans and chunky black Chelsea boots.")
 
 RAFI = ("Rafi: Meir's little brother, about two and a half, clearly a little boy. Jewish boys traditionally do not cut their "
  "hair until age three, which is the only reason his hair is long; in every other way he looks like a boy: boy's clothes, no "

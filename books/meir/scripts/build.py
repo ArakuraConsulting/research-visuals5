@@ -6,7 +6,7 @@ from gen import STYLE, MEIR, RAFI
 os.chdir(ROOT)
 s = json.load(open("story.json"))
 SHEET = (f"Create a character reference sheet for a children's picture book, landscape 16:9. {MEIR} Show Meir three times "
-         f"on a plain cream background: front view standing and smiling, three-quarter view holding one red toy building brick, "
+         f"on a plain cream background: front view standing and smiling, three-quarter view holding one red toy building brick, and one view from behind showing the beaded hood, "
          f"and sitting cross-legged looking delighted. {STYLE}")
 RAFI_SHEET = (f"Create a character reference sheet for Meir's little brother Rafi, in exactly the same soft watercolor "
               f"picture-book style as Meir's attached character sheet, landscape 16:9, plain cream background. {RAFI} "
@@ -20,8 +20,8 @@ def page_prompt(p):
     return (f"Next page of the same picture book, widescreen 16:9. CHARACTER LOCK: the attached character sheets are the only "
             f"reference for how the children look. Copy Meir exactly from his sheet: a 4-year-old with a big round head, very round "
             f"face, full round cheeks, big round shining eyes, short chubby body and short legs (head about one quarter of his height), "
-            f"short dark-brown hair with a soft fringe, a small white crocheted kippah on the back of his head. Do not make him older, "
-            f"taller, slimmer, or give him a longer face. Scene: {p['scene']} Leave a calm, softly colored area near the top or one side "
+            f"very short dark-brown hair, a sky-blue cloth kippah, his blue beaded hoodie, black skinny jeans and black Chelsea boots. "
+            f"Do not make him older, taller, slimmer, or give him a longer face. No readable words or letters on his clothes or beads. Scene: {p['scene']} Leave a calm, softly colored area near the top or one side "
             f"where story text will go.{extra}{jer} {STYLE}")
 # prompts
 L = [f"# {s['title']}: Gemini illustration prompts\n", "## How to use these in the Gemini app\n",
