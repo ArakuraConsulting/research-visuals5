@@ -26,7 +26,9 @@ for p in s["pages"]:
     art = f'<img src="{im}">' if im else '<div class="todo">Illustration to come</div>'
     pages.append(f'''<section class="pg"><div class="panel {size}">{t}<span class="num">{int(p["id"])}</span></div><div class="art">{art}</div></section>''')
 pages.append('<section class="pg solo notes"><div><h2>For grown-ups: the sources behind Meir\'s city</h2><p class="lead">Each thing Meir builds comes from a real source.</p><ul>'
-             + "".join(f"<li>{md_inline(l)}</li>" for l in src) + "</ul></div></section>")
+             + "".join(f"<li>{md_inline(l)}</li>" for l in src) + "</ul>" + (lambda h: f'<p class="hoodie"><b>{esc(h.split(":",1)[0])}:</b>{esc(h.split(":",1)[1])}</p>')(open("scripts/hoodie_note.txt").read().strip()) + "</div></section>")
+au = json.load(open("scripts/author.json"))
+pages.append(f'<section class="pg solo"><div class="about"><h2>About the author</h2><p>{esc(au["back"])}</p></div></section>')
 css = '''
 @page { size: 16.25in 6.75in; margin: 0 }
 * { box-sizing: border-box }
@@ -48,8 +50,10 @@ body { margin: 0; font-family: "Nunito", sans-serif; color: #2a2f45; -webkit-pri
 .solo { justify-content: center; align-items: center }
 .ded { font: italic 500 24pt "Fredoka", sans-serif; text-align: center }
 .epi { max-width: 8in; text-align: center; font: 500 22pt/1.4 "Fredoka", sans-serif } .epi .ref { font: 400 13pt "Nunito", sans-serif; color: #7a7f95; margin-top: 0.15in }
+.about { max-width: 6.5in; text-align: center; font: 400 15pt/1.5 "Nunito", sans-serif } .about h2 { font: 600 20pt "Fredoka", sans-serif; margin: 0 0 0.2in }
 .notes > div { width: 13in; columns: 2; column-gap: 0.6in; font-size: 10.5pt; line-height: 1.45 }
 .notes h2 { column-span: all; font: 600 20pt "Fredoka", sans-serif; margin: 0 0 0.05in } .notes .lead { column-span: all; margin: 0 0 0.15in; color: #6a6f85 }
+.notes .hoodie { column-span: all; margin: 0.15in 0 0; padding-top: 0.12in; border-top: 1px solid #e2d8c4 }
 .notes ul { margin: 0; padding-left: 1.1em } .notes li { margin-bottom: 0.08in; break-inside: avoid }
 '''
 doc = f'''<!doctype html><html><head><meta charset="utf-8">

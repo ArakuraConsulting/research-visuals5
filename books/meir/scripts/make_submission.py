@@ -12,7 +12,7 @@ note = ("Meir is four, and to him everything is something: chairs become a train
  "already everything, what will we imagine?")
 body = ["Dear Mrs. Rosenfeld,", "",
  f"I am submitting my picture book manuscript, What Will Meir Imagine?, for your consideration. It is about {approx} words, written for ages 3-6, and based on a true story.",
- "", note, "", "The Torah sources behind each idea in the story are listed in a short note for parents at the end of the manuscript.", "",
+ "", note, "", json.load(open("scripts/author.json"))["about"], "", "The Torah sources behind each idea in the story are listed in a short note for parents at the end of the manuscript.", "",
  "Thank you for your time and consideration.", "", "Yael Simon", "", "----------", "",
  "WHAT WILL MEIR IMAGINE?", "Based on a true story", "by Yael Simon", "",
  "Yael Simon", "[Postal address]", "[Phone number]", "[Email address]", "",

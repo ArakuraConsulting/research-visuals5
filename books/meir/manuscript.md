@@ -287,3 +287,21 @@ Each thing Meir builds comes from a real source. Please have these checked by yo
 - **"Hashem will build that one" (page 14):** Rashi on Sukkah 41a teaches that the third Beis HaMikdash will come down already built from Heaven. The Rambam (Hilchos Melachim 11:1) describes Mashiach building it. The story follows Rashi's view.
 - **Children playing in Yerushalayim (page 17):** Zechariah 8:5.
 - **Epigraph:** Tehillim 126:1, sung before bentching on Shabbos and Yom Tov.
+
+
+**Meir's hoodie:** The beaded hoodie Meir wears throughout this book comes from STUDD by Gabby, a bespoke mental health and happiness brand sold worldwide. Its vision of inner joy and happiness is the same idea at the heart of this story: Who is rich? The one who is happy with what he has.
+
+
+---
+
+## About the author
+
+**Back cover or final page:**
+
+Yael Simon is a writer, strategist and speaker based in London, and storytelling is woven into all her work. Her first children's story was published by Hachai Publishing. Her writing has appeared in The Times of Israel and The Jerusalem Post Magazine, and she is the author of The Art of the Deal with God: Confidence Companion.
+
+**Jacket flap or inside page:**
+
+Yael Simon is a writer, strategist and speaker based in London. She advises families, foundations and governments on where their money goes and what it builds, and storytelling is woven into all her work.
+
+Her first children's story was published by Hachai Publishing. Her writing has appeared in The Times of Israel and The Jerusalem Post Magazine, and she is the author of The Art of the Deal with God: Confidence Companion. She speaks to audiences around the world on faith, confidence, self-worth and women in business, and she comes from a family of Baghdadi Jews whose stories she has been retelling since she was small.
